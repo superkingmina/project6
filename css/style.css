@@ -1,0 +1,93 @@
+*{
+    background-color: #eef4fc;
+    color: #0f172a;
+    font-family: arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+#profile-card{
+    background-color: #ffff;
+    border: 1px solid;
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 35px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+#status-badge{
+    background-color: #dcfce7;
+    color: #166534;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+
+
+#theme-btn{
+    background-color: #f1f5f9;
+    color: #0f172a;
+    margin-bottom: 10px;
+    border: 1px solid #cbd5e1;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 20px;
+    courser: pointer;
+}
+
+h1{
+    font-size: 25px;
+    margin-botton:  10px;
+}
+
+p{
+    color: #475569;
+    light-hight: 1.6;
+}
+
+#status-btn{
+    width: 100%;
+    background-color: #2563eb;
+    color: #ffff;
+    border: none;
+    padding: 6px 12px;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.busy{
+    color: #991b1b;
+}
+
+#status-badge.busy{
+    background-color: #fee2e2;
+    color: #991b1b;
+}
+
+
+body.dark #profile-card{
+    background-color: #1e293b;
+    border-color: #334155;
+    color: #f8fafc;
+}
+
+body.dark #profile-card h1,
+body.dark #profile-card p {
+    background-color: #334155;
+    color: #f8fafc;
+}
+
+body.dark #theme-btn {
+    background-color: #334155;
+    color: #f8fafc;
+    border-color: #475569;
+}
+
+body.dark #profile-card p.busy {
+    color: #fca5a5;
+}
+    
+
